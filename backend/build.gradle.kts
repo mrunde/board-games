@@ -21,7 +21,7 @@ repositories {
 
 val exposedVersion = "1.6.1"
 val openApiVersion = "3.2.1"
-val postgresqlVersion = "42.7.14"
+val postgresqlVersion = "42.7.15"
 
 dependencies {
   // Spring Boot
