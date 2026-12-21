@@ -20,7 +20,7 @@ repositories {
 }
 
 val exposedVersion = "1.6.1"
-val openApiVersion = "3.2.1"
+val openApiVersion = "3.3.0"
 val postgresqlVersion = "42.7.15"
 
 dependencies {
