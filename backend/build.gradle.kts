@@ -19,7 +19,7 @@ repositories {
   mavenCentral()
 }
 
-val exposedVersion = "1.6.1"
+val exposedVersion = "1.6.2"
 val openApiVersion = "3.2.1"
 val postgresqlVersion = "42.7.15"
 
